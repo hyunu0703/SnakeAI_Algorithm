@@ -29,6 +29,52 @@ public sealed class SnakeAI
     private Vector2Int size;
     private int tileCount;
 
+    public sealed class AnalysisSnapshot
+    {
+        public IReadOnlyList<Vector2Int> BfsVisited { get; internal set; }
+        public IReadOnlyList<Vector2Int> DfsVisited { get; internal set; }
+        public IReadOnlyList<Vector2Int> FoodPath { get; internal set; }
+        public int FoodDistance { get; internal set; }
+        public int ReachableSpace { get; internal set; }
+        public bool TailReachable { get; internal set; }
+    }
+
+    // 현재 보드의 결과를 복사한다. 후보 방향의 가상 이동 데이터는 화면에 노출하지 않는다.
+    public AnalysisSnapshot Analyze(Vector2Int boardSize, Queue<Vector2Int> body, Vector2Int? food)
+    {
+        long area = (long)boardSize.x * boardSize.y;
+        if (boardSize.x <= 0 || boardSize.y <= 0 || area > int.MaxValue || body == null || body.Count == 0)
+            return null;
+
+        size = boardSize;
+        tileCount = (int)area;
+        ResetSimulation(body);
+        if (simulatedCells.Count != body.Count) return null;
+        Vector2Int head = Vector2Int.zero;
+        foreach (Vector2Int cell in body)
+        {
+            if (!InBounds(cell)) return null;
+            head = cell;
+        }
+        if (food.HasValue && (!InBounds(food.Value) || simulatedCells.Contains(food.Value))) return null;
+
+        bool foundFood = food.HasValue && FindPath(head, food.Value, true);
+        var bfsCells = food.HasValue ? new List<Vector2Int>(visited).ToArray() : Array.Empty<Vector2Int>();
+        var foodPath = foundFood ? path.ToArray() : Array.Empty<Vector2Int>();
+        int reachable = CountReachableTiles(head);
+        var dfsCells = new List<Vector2Int>(visited).ToArray();
+        bool reachesTail = FindPath(head, simulatedBody.Peek(), false);
+        return new AnalysisSnapshot
+        {
+            BfsVisited = Array.AsReadOnly(bfsCells),
+            DfsVisited = Array.AsReadOnly(dfsCells),
+            FoodPath = Array.AsReadOnly(foodPath),
+            FoodDistance = foundFood ? foodPath.Length : -1,
+            ReachableSpace = reachable,
+            TailReachable = reachesTail
+        };
+    }
+
 
     // 꼬리부터 머리 순서로 저장된 몸통을 읽고 다음 이동 방향을 반환
     public bool TryGetNextDirection(Vector2Int boardSize, Queue<Vector2Int> body, Vector2Int? food, out Vector2Int direction)

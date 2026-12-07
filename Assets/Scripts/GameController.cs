@@ -28,6 +28,7 @@ public sealed class GameController : MonoBehaviour
     public float ElapsedTime { get; private set; }
     public int SimulationSpeed { get; private set; } = 1;
     public Vector2Int NextDirection { get; private set; }
+    public SnakeAI.AnalysisSnapshot Analysis { get; private set; }
     public event Action Changed;
 
     private bool hasNextDirection;
@@ -98,6 +99,7 @@ public sealed class GameController : MonoBehaviour
         Score = 0;
         MoveCount = 0;
         ElapsedTime = 0;
+        Analysis = null;
         NextDirection = Vector2Int.zero;
         State = GameState.Running;
         if (board.IsFull(snake))
@@ -166,11 +168,13 @@ public sealed class GameController : MonoBehaviour
     {
         hasNextDirection = ai.TryGetNextDirection(board.Size, snake.Body, board.Food, out Vector2Int direction);
         NextDirection = direction;
+        Analysis = ai.Analyze(board.Size, snake.Body, board.Food);
     }
 
     private void FinishGame(GameState result)
     {
         State = result;
+        if (ai != null) Analysis = ai.Analyze(board.Size, snake.Body, board.Food);
         StopMovement();
         RefreshUI();
     }

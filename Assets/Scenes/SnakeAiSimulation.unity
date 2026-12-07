@@ -7531,7 +7531,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnakeSimulationUI
   controller: {fileID: 504482005}
-  boardView: {fileID: 1168029402}
   startButton: {fileID: 434325627}
   pauseButton: {fileID: 117049348}
   restartButton: {fileID: 1724706675}
@@ -10542,8 +10541,8 @@ RectTransform:
   m_Children:
   - {fileID: 703356931}
   - {fileID: 423805978}
-  - {fileID: 571359771}
   - {fileID: 1442458903}
+  - {fileID: 571359771}
   - {fileID: 1787546196}
   - {fileID: 895095811}
   m_Father: {fileID: 1987347859}
@@ -10565,6 +10564,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dd4639edfc4eeb24780d2f7e4929f1e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnakeBoardView
+  controller: {fileID: 504482005}
+  bfsToggle: {fileID: 1761575769}
+  dfsToggle: {fileID: 93851696}
+  pathToggle: {fileID: 1621994449}
   cells:
   - {fileID: 1084572935}
   - {fileID: 1074270158}

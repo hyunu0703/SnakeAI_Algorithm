@@ -7,7 +7,6 @@ using UnityEngine.UI;
 public sealed class SnakeSimulationUI : MonoBehaviour
 {
     [SerializeField] private GameController controller;
-    [SerializeField] private SnakeBoardView boardView;
     [SerializeField] private Button startButton;
     [SerializeField] private Button pauseButton;
     [SerializeField] private Button restartButton;
@@ -89,12 +88,12 @@ public sealed class SnakeSimulationUI : MonoBehaviour
         lengthText.text = controller.Snake.Length.ToString();
         displayedSecond = -1;
         Update();
-        distanceText.text = "-";
-        spaceText.text = "-";
-        tailText.text = "-";
+        var analysis = controller.Analysis;
+        distanceText.text = analysis == null ? "-" : analysis.FoodDistance < 0 ? "경로 없음" : $"{analysis.FoodDistance} 칸";
+        spaceText.text = analysis == null ? "-" : $"{analysis.ReachableSpace} 칸";
+        tailText.text = analysis == null ? "-" : analysis.TailReachable ? "가능" : "불가";
         resultText.gameObject.SetActive(ended || paused);
         resultText.text = paused ? "일시정지" : state == GameController.GameState.Cleared ? "게임 클리어!" : "게임 오버";
-        boardView.Render(controller);
 
         if (lastRun != controller.RunNumber)
         {
