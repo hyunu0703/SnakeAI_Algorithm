@@ -2,7 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>실제 Board/Snake 좌표를 기존 Canvas 격자에 표시한다. 게임 규칙은 변경하지 않는다.</summary>
+/// <summary>
+/// 뱀과 먹이, AI 탐색 결과를 격자에 표시
+///
+/// 연관된 스크립트
+/// GameController.cs -> 맵, 뱀, 탐색 정보 제공
+/// 토글 -> 탐색 결과와 경로 표시 전환
+/// </summary>
 public sealed class SnakeBoardView : MonoBehaviour
 {
     [SerializeField] private GameController controller;
@@ -66,7 +72,7 @@ public sealed class SnakeBoardView : MonoBehaviour
     private void EnsureImages()
     {
         LayoutRebuilder.ForceRebuildLayoutImmediate((RectTransform)cells[0].parent);
-        // 복구 전 스크립트를 읽은 씬에도 남아 있는 실제 레이어를 다시 연결한다.
+        // 복구 전 스크립트를 사용한 씬에 남아 있는 실제 레이어 재연결
         if (bfsLayer == null) bfsLayer = transform.Find("BFS_Overlay") as RectTransform;
         if (dfsLayer == null) dfsLayer = transform.Find("DFS_Overlay") as RectTransform;
         if (pathLayer == null) pathLayer = transform.Find("Path_Overlay") as RectTransform;
@@ -110,7 +116,7 @@ public sealed class SnakeBoardView : MonoBehaviour
         int width = game.Board.Size.x;
         if (game.Board.TileCount != cells.Length)
         {
-            Debug.LogError("Canvas 격자와 Board 크기가 일치하지 않습니다.", this);
+            Debug.LogError("Canvas 격자와 Board 크기가 일치하지 않습니다", this);
             return;
         }
         RefreshLayout();
@@ -150,7 +156,7 @@ public sealed class SnakeBoardView : MonoBehaviour
         }
     }
 
-    // 레이아웃 완료 후에도 셀에 맞춰 배치하며 서로 다른 부모의 좌표계를 변환한다.
+    // 레이아웃 완료 후 셀 기준 배치 및 서로 다른 부모의 좌표계 변환
     private void RefreshLayout()
     {
         if (pieces == null || bfs == null || dfs == null || path == null) return;
@@ -172,7 +178,7 @@ public sealed class SnakeBoardView : MonoBehaviour
         var rect = image.rectTransform;
         rect.pivot = new Vector2(.5f, .5f);
         rect.sizeDelta = new Vector2(max.x - min.x, max.y - min.y) * scale;
-        // DFS는 셀 크기의 12%, 왼쪽/아래 여백은 각각 6%로 유지한다.
+        // DFS 크기는 셀의 12%, 왼쪽과 아래 여백은 각각 6%로 유지
         rect.localPosition = bottomLeft
             ? min + new Vector3(rect.sizeDelta.x * .5f + (max.x - min.x) * .06f,
                 rect.sizeDelta.y * .5f + (max.y - min.y) * .06f, 0)

@@ -4,7 +4,14 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>시작·재시작, 단일 Coroutine 이동 주기와 각 시스템의 실행 순서를 관리한다.</summary>
+/// <summary>
+/// 게임 진행과 점수, 배속 관리
+///
+/// 연관된 스크립트
+/// Board.cs, Snake.cs -> 맵과 뱀 상태 관리
+/// SnakeAI.cs -> 다음 이동 방향 계산
+/// SnakeBoardView.cs, SnakeSimulationUI.cs -> 변경 알림을 받아 화면 갱신
+/// </summary>
 public sealed class GameController : MonoBehaviour
 {
     public enum GameState { Idle, Running, GameOver, Cleared, Paused }
@@ -35,7 +42,7 @@ public sealed class GameController : MonoBehaviour
 
     private void Update()
     {
-        if (State == GameState.Running) ElapsedTime += Time.deltaTime;
+        if (State == GameState.Running) ElapsedTime += Time.deltaTime * SimulationSpeed;
     }
 
     private void OnEnable()
@@ -51,7 +58,7 @@ public sealed class GameController : MonoBehaviour
             FinishGame(GameState.GameOver);
     }
 
-    // Button OnClick에서도 호출할 수 있다. 실행 중 중복 입력은 무시한다.
+    // Button OnClick에서도 호출 가능, 실행 중 중복 입력 무시
     public void StartGame()
     {
         if (!isActiveAndEnabled || State == GameState.Running || State == GameState.Paused) return;
@@ -83,17 +90,17 @@ public sealed class GameController : MonoBehaviour
     {
         if (board == null || snake == null)
         {
-            Debug.LogError("GameController에 Board와 Snake를 연결해야 합니다.", this);
+            Debug.LogError("GameController에 Board와 Snake를 연결해야 합니다", this);
             return;
         }
         if (!board.Initialize() ||
             !snake.Initialize(board, new Vector2Int(board.Size.x / 2, board.Size.y / 2)))
         {
-            Debug.LogError("맵 크기 또는 뱀 시작 좌표가 올바르지 않습니다.", this);
+            Debug.LogError("맵 크기 또는 뱀 시작 좌표가 올바르지 않습니다", this);
             return;
         }
 
-        // AI의 이전 탐색 상태도 함께 초기화한다.
+        // AI의 이전 탐색 상태도 함께 초기화
         ai = new SnakeAI();
         RunNumber++;
         Score = 0;
@@ -121,7 +128,7 @@ public sealed class GameController : MonoBehaviour
         {
             yield return null;
             if (State != GameState.Running) continue;
-            // Apply speed changes to the current wait without changing the UI clock.
+            // 생존 시간과 동일한 시뮬레이션 배속 적용
             remaining -= Time.deltaTime * SimulationSpeed;
             if (remaining > 0) continue;
             MoveOnce();
@@ -158,7 +165,7 @@ public sealed class GameController : MonoBehaviour
             return;
         }
 
-        // 먹이가 없으면 이동 후 한 번만 재시도한다. 같은 프레임에서 반복하지 않는다.
+        // 먹이가 없으면 이동 후 한 번만 생성 재시도, 같은 프레임 내 반복 방지
         if (!board.Food.HasValue) board.TrySpawnFood(snake);
         PrepareNextMove();
         RefreshUI();

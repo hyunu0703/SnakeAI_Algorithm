@@ -3,7 +3,12 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>시뮬레이션 버튼, 통계 및 길이가 제한된 로그를 갱신한다.</summary>
+/// <summary>
+/// 조작 버튼, 게임 통계, 로그 표시
+///
+/// 연관된 스크립트
+/// GameController.cs -> 버튼 입력 처리와 게임 정보 제공
+/// </summary>
 public sealed class SnakeSimulationUI : MonoBehaviour
 {
     [SerializeField] private GameController controller;

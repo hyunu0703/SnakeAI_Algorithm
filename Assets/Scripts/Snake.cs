@@ -2,7 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
-/// <summary>꼬리 → 머리 Queue와 점유 HashSet으로 실제 뱀 상태를 관리한다.</summary>
+/// <summary>
+/// 뱀의 이동, 성장, 충돌 판정
+///
+/// 연관된 스크립트
+/// GameController.cs -> 초기화와 이동 요청
+/// Board.cs -> 맵 경계와 먹이 위치 제공
+/// </summary>
 public sealed class Snake : MonoBehaviour
 {
     [SerializeField] private Tilemap snakeTilemap;
@@ -12,7 +18,7 @@ public sealed class Snake : MonoBehaviour
     private readonly Queue<Vector2Int> body = new Queue<Vector2Int>();
     private readonly HashSet<Vector2Int> occupiedCells = new HashSet<Vector2Int>();
 
-    // 같은 어셈블리의 GameController가 기존 SnakeAI의 Queue 입력에 전달한다.
+    // 같은 어셈블리의 GameController를 통해 SnakeAI의 Queue 입력으로 전달
     internal Queue<Vector2Int> Body => body;
     public IEnumerable<Vector2Int> Positions => body;
     public Vector2Int Head { get; private set; }
@@ -38,7 +44,7 @@ public sealed class Snake : MonoBehaviour
         return occupiedCells.Contains(cell);
     }
 
-    // 실패 시 원본 상태를 유지한다. 먹이 제거 및 재생성은 GameController가 담당한다.
+    // 이동 실패 시 원본 상태 유지, 먹이 제거 및 재생성은 GameController에서 처리
     public bool TryMove(Board board, Vector2Int direction, out bool ateFood)
     {
         ateFood = false;
@@ -69,7 +75,7 @@ public sealed class Snake : MonoBehaviour
         return true;
     }
 
-    // 표시 갱신은 O(길이), 좌표 이동과 충돌 판정은 평균 O(1)이다.
+    // 시간 복잡도: 표시 갱신 O(길이), 좌표 이동과 충돌 판정 평균 O(1)
     private void Render()
     {
         if (snakeTilemap == null) return;

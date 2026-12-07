@@ -2,7 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
-/// <summary>맵 좌표와 먹이 상태를 관리한다. 각 Tilemap은 전용 레이어로 연결한다.</summary>
+/// <summary>
+/// 맵 크기와 먹이 위치 관리
+///
+/// 연관된 스크립트
+/// GameController.cs -> 초기화와 먹이 생성 요청
+/// Snake.cs -> 먹이 생성에 필요한 위치와 점유 정보 제공
+/// </summary>
 public sealed class Board : MonoBehaviour
 {
     [SerializeField, Min(1)] private int sideLength = 10;
@@ -57,7 +63,7 @@ public sealed class Board : MonoBehaviour
         return TileCount > 0 && snake != null && snake.Length == TileCount;
     }
 
-    // 현재 몸통을 장애물로 취급한다. 후보가 없으면 다음 이동 후 재시도한다.
+    // 현재 몸통을 장애물로 취급, 먹이 생성 후보가 없으면 다음 이동 후 재시도
     public bool TrySpawnFood(Snake snake)
     {
         if (Food.HasValue) return true;
