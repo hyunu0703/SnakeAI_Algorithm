@@ -9,10 +9,13 @@ using UnityEngine;
 /// 사용 알고리즘 및 구현 함수
 /// BFS(너비 우선 탐색) -                 FindPath()
 /// DFS(깊이 우선 탐색) -                 AnalyzeSpace()
+/// A*(몸통 이동을 반영한 제한 탐색) -    TryPlanMovingFood()
+/// 미래 탈출 경로 검사 -                 CanReachSafety()
+/// 검증된 먹이 경로 유지 -               TryFollowFoodPlan()
 /// 경로 역추적 -                         FindPath()
 /// 맨해튼 거리(몸통 인접 검사) -         TryInitialize()
 /// 휴리스틱 안전성 평가 -                EvaluateSafety()
-/// 가상 이동 및 경로 시뮬레이션 -        SimulateMove(), SimulatePath()
+/// 가상 이동 및 경로 시뮬레이션 -        TrySimulateMove(), SimulatePath()
 /// 가중치 점수 계산 -                    EvaluateSafety(), EvaluateDirection()
 /// 후보 점수 비교 및 최적 방향 선택 -    TryGetNextDirection()
 /// </summary>
@@ -28,6 +31,58 @@ public sealed class SnakeAI
     private const float TailWeight = 0.5f;
     private const float SpaceWeight = 0.3f;
     private const float FoodWeight = 0.2f;
+    private const int MaxEscapeStates = 128;
+    private const int MaxFoodSearchStates = 2048;
+
+    private sealed class BodyComparer : IEqualityComparer<Vector2Int[]>
+    {
+        public static readonly BodyComparer Instance = new BodyComparer();
+
+        public bool Equals(Vector2Int[] left, Vector2Int[] right)
+        {
+            if (ReferenceEquals(left, right)) return true;
+            if (left == null || right == null || left.Length != right.Length) return false;
+            for (int i = 0; i < left.Length; i++)
+                if (left[i] != right[i]) return false;
+            return true;
+        }
+
+        public int GetHashCode(Vector2Int[] body)
+        {
+            unchecked
+            {
+                int hash = 17;
+                foreach (Vector2Int cell in body)
+                {
+                    hash = hash * 31 + cell.x;
+                    hash = hash * 31 + cell.y;
+                }
+                return hash;
+            }
+        }
+    }
+
+    private sealed class FoodSearchState : IComparable<FoodSearchState>
+    {
+        public Vector2Int[] Body;
+        public FoodSearchState Parent;
+        public int Depth;
+        public int Distance;
+        public int Order;
+
+        public int CompareTo(FoodSearchState other)
+        {
+            int result = (Depth + Distance).CompareTo(other.Depth + other.Distance);
+            if (result == 0) result = Distance.CompareTo(other.Distance);
+            return result != 0 ? result : Order.CompareTo(other.Order);
+        }
+    }
+
+    // 안전성을 확인한 먹이 경로를 매 이동마다 바꾸지 않고 끝까지 따른다.
+    private readonly Queue<Vector2Int> foodPlan = new Queue<Vector2Int>();
+    private readonly Queue<Vector2Int> expectedBody = new Queue<Vector2Int>();
+    private Vector2Int plannedSize;
+    private Vector2Int? plannedFood;
 
     // 후보 이동에 따른 몸통 변화와 충돌 여부를 확인하는 자료구조
     private readonly Queue<Vector2Int> simulatedBody = new Queue<Vector2Int>();             // 가상 이동 시뮬레이션 - 꼬리부터 머리까지 몸통 좌표를 선입선출로 관리
@@ -77,7 +132,12 @@ public sealed class SnakeAI
     {
         direction = Vector2Int.zero;
         if (!TryInitialize(boardSize, body, food, out Vector2Int head) || body.Count == tileCount)
+        {
+            ClearFoodPlan();
             return false;
+        }
+
+        if (TryFollowFoodPlan(body, food, out direction)) return true;
 
         // 후보 열거 및 필터링: 상하좌우 4방향 중 충돌하지 않는 방향만 수집
         int count = 0;
@@ -85,7 +145,7 @@ public sealed class SnakeAI
         foreach (Vector2Int candidate in Directions)
         {
             Vector2Int next = head + candidate;
-            if (CanMove(next, food.HasValue && next == food.Value))
+            if (CanMove(next))
                 candidates[count++] = candidate;
         }
 
@@ -100,7 +160,7 @@ public sealed class SnakeAI
             if (i > 0) ResetSimulation(body);
             Vector2Int candidate = candidates[i];
             Vector2Int next = head + candidate;
-            SimulateMove(next, food.HasValue && next == food.Value);
+            if (!TrySimulateMove(next, food.HasValue && next == food.Value)) continue;
 
             // 맵을 모두 채우는 이동은 추가 생존 평가 없이 즉시 선택
             if (simulatedBody.Count == tileCount)
@@ -111,10 +171,11 @@ public sealed class SnakeAI
 
             bool safeFood = EvaluateDirection(next, food, out float score, out int distance);
 
-            // 가중치 점수 비교: 안전한 먹이 경로 여부, 점수, 짧은 거리 순으로 최적 후보 선택
+            // 안전한 먹이 경로끼리는 거리를 우선하여 생존 점수 때문에 먹이를 계속 미루지 않음
             if (!found || (safeFood && !bestSafeFood) ||
-                (safeFood == bestSafeFood && (score > bestScore ||
-                (score == bestScore && distance < bestDistance))))
+                (safeFood == bestSafeFood &&
+                ((safeFood && distance < bestDistance) ||
+                ((!safeFood || distance == bestDistance) && score > bestScore))))
             {
                 bestScore = score;
                 bestDistance = distance;
@@ -123,7 +184,150 @@ public sealed class SnakeAI
                 found = true;
             }
         }
+
+        // 고정된 몸통으로는 경로가 없거나 위험해 보여도, 꼬리가 이동하면 안전한 길이 열릴 수 있다.
+        if (found && !bestSafeFood && food.HasValue && TryPlanMovingFood(body, food.Value, out Vector2Int plannedDirection))
+        {
+            direction = plannedDirection;
+            return true;
+        }
+
+        if (found && bestSafeFood)
+        {
+            ResetSimulation(body);
+            Vector2Int next = head + direction;
+            if (TrySimulateMove(next, next == food.Value) &&
+                (next == food.Value || FindPath(next, food.Value)))
+            {
+                foodPlan.Enqueue(next);
+                if (next != food.Value)
+                    foreach (Vector2Int cell in path) foodPlan.Enqueue(cell);
+                PrepareFoodPlan(body, food.Value);
+                if (TryFollowFoodPlan(body, food, out Vector2Int confirmedDirection))
+                    direction = confirmedDirection;
+            }
+        }
         return found;
+    }
+
+    private void ClearFoodPlan()
+    {
+        foodPlan.Clear();
+        expectedBody.Clear();
+        plannedFood = null;
+    }
+
+    private static void CopyBody(IEnumerable<Vector2Int> source, Queue<Vector2Int> target)
+    {
+        target.Clear();
+        foreach (Vector2Int cell in source) target.Enqueue(cell);
+    }
+
+    private void PrepareFoodPlan(Queue<Vector2Int> body, Vector2Int food)
+    {
+        plannedSize = size;
+        plannedFood = food;
+        CopyBody(body, expectedBody);
+        ResetSimulation(body);
+    }
+
+    // 이동 후 몸통 전체를 탐색 상태에 포함하여 현재 몸통 칸도 실제로 비워진 뒤에만 통과
+    private bool TryPlanMovingFood(Queue<Vector2Int> body, Vector2Int food, out Vector2Int direction)
+    {
+        direction = Vector2Int.zero;
+        var pending = new SortedSet<FoodSearchState>();
+        var bestDepth = new Dictionary<Vector2Int[], int>(BodyComparer.Instance);
+        int order = 0;
+        Vector2Int head = Vector2Int.zero;
+        foreach (Vector2Int cell in body) head = cell;
+        pending.Add(new FoodSearchState
+        {
+            Body = body.ToArray(),
+            Distance = Math.Abs(head.x - food.x) + Math.Abs(head.y - food.y),
+            Order = order++
+        });
+        int examined = 0;
+
+        while (pending.Count > 0 && examined++ < MaxFoodSearchStates)
+        {
+            FoodSearchState state = pending.Min;
+            pending.Remove(state);
+            ResetSimulation(state.Body);
+            head = state.Body[state.Body.Length - 1];
+            if (head == food)
+            {
+                if (!EvaluateSafety(head, out _) && !CanReachSafety()) continue;
+                var route = new Stack<Vector2Int>();
+                for (FoodSearchState step = state; step.Parent != null; step = step.Parent)
+                    route.Push(step.Body[step.Body.Length - 1]);
+                foreach (Vector2Int cell in route) foodPlan.Enqueue(cell);
+                PrepareFoodPlan(body, food);
+                return TryFollowFoodPlan(body, food, out direction);
+            }
+            if (state.Depth >= tileCount) continue;
+
+            foreach (Vector2Int dir in Directions)
+            {
+                Vector2Int next = head + dir;
+                if (!CanMove(next)) continue;
+                bool grows = next == food;
+                var moved = new Vector2Int[state.Body.Length + (grows ? 1 : 0)];
+                Array.Copy(state.Body, grows ? 0 : 1, moved, 0, moved.Length - 1);
+                moved[moved.Length - 1] = next;
+                int depth = state.Depth + 1;
+                if (bestDepth.TryGetValue(moved, out int previousDepth) && previousDepth <= depth) continue;
+                bestDepth[moved] = depth;
+                pending.Add(new FoodSearchState
+                {
+                    Body = moved, Parent = state, Depth = depth,
+                    Distance = Math.Abs(next.x - food.x) + Math.Abs(next.y - food.y),
+                    Order = order++
+                });
+            }
+        }
+        return false;
+    }
+
+    private bool TryFollowFoodPlan(Queue<Vector2Int> body, Vector2Int? food, out Vector2Int direction)
+    {
+        direction = Vector2Int.zero;
+        bool matches = food.HasValue && foodPlan.Count > 0 && plannedSize == size && plannedFood == food &&
+            expectedBody.Count == body.Count;
+        if (matches)
+        {
+            using (var expected = expectedBody.GetEnumerator())
+            {
+                foreach (Vector2Int cell in body)
+                {
+                    if (!expected.MoveNext() || expected.Current != cell)
+                    {
+                        matches = false;
+                        break;
+                    }
+                }
+            }
+        }
+        if (!matches)
+        {
+            ClearFoodPlan();
+            return false;
+        }
+
+        Vector2Int next = foodPlan.Peek();
+        Vector2Int head = Vector2Int.zero;
+        foreach (Vector2Int cell in body) head = cell;
+        Vector2Int candidate = next - head;
+        if (Math.Abs(candidate.x) + Math.Abs(candidate.y) != 1 || !CanMove(next))
+        {
+            ClearFoodPlan();
+            return false;
+        }
+
+        foodPlan.Dequeue();
+        if (next != food.Value) expectedBody.Dequeue();
+        expectedBody.Enqueue(next);
+        direction = candidate;
+        return true;
     }
 
     private bool TryInitialize(Vector2Int boardSize, Queue<Vector2Int> body, Vector2Int? food, out Vector2Int head)
@@ -159,7 +363,7 @@ public sealed class SnakeAI
         return cell.x >= 0 && cell.y >= 0 && cell.x < size.x && cell.y < size.y;
     }
 
-    private void ResetSimulation(Queue<Vector2Int> body)
+    private void ResetSimulation(IEnumerable<Vector2Int> body)
     {
         simulatedBody.Clear();
         simulatedCells.Clear();
@@ -171,19 +375,21 @@ public sealed class SnakeAI
         }
     }
 
-    // 벽과 몸통 충돌을 검사하되 일반 이동에서 비워질 꼬리 칸은 허용
-    private bool CanMove(Vector2Int next, bool grows)
+    // 꼬리가 비워지기 전에 충돌을 검사하여 현재 몸통의 모든 칸으로 진입을 차단
+    private bool CanMove(Vector2Int next)
     {
-        return InBounds(next) && (!simulatedCells.Contains(next) ||
-            (!grows && next == simulatedBody.Peek()));
+        return InBounds(next) && !simulatedCells.Contains(next);
     }
 
-    // 일반 이동은 꼬리를 제거하고 성장 시에는 유지하며 순서와 점유 상태를 동기화
-    private void SimulateMove(Vector2Int next, bool grows)
+    // 충돌 시 상태를 유지하고 실패를 반환한다. 유효한 이동만 몸통과 점유 상태에 반영
+    private bool TrySimulateMove(Vector2Int next, bool grows)
     {
+        if (!CanMove(next)) return false;
+
         if (!grows) simulatedCells.Remove(simulatedBody.Dequeue());
         simulatedBody.Enqueue(next);
         simulatedCells.Add(next);
+        return true;
     }
 
     // BFS(너비 우선 탐색): 현재 점유 상태에서 최단 경로 탐색, 미래 몸통 이동은 고려하지 않음
@@ -193,7 +399,6 @@ public sealed class SnakeAI
         visited.Clear();
         previous.Clear();
         path.Clear();
-        Vector2Int tail = simulatedBody.Peek();
         frontier.Enqueue(start);
         visited.Add(start);
 
@@ -217,8 +422,8 @@ public sealed class SnakeAI
             {
                 Vector2Int next = current + dir;
 
-                // BFS 방문 처리: 꼬리는 통과 가능하다고 가정하고 HashSet으로 중복 방문 차단
-                if (!InBounds(next) || (simulatedCells.Contains(next) && next != tail) || !visited.Add(next))
+                // BFS도 이동 후보 검사와 동일하게 꼬리를 포함한 몸통 전체를 장애물로 취급
+                if (!InBounds(next) || simulatedCells.Contains(next) || !visited.Add(next))
                     continue;
 
                 previous.Add(next, current);
@@ -283,6 +488,36 @@ public sealed class SnakeAI
         return reachesTail && reachable >= Math.Min(simulatedBody.Count, freeTiles);
     }
 
+    // 먹이 도착 시의 고정된 몸통만으로 탈락시키지 않고, 실제로 몸통을 이동시켜
+    // 기존 안전 조건을 만족하는 탈출 상태까지 도달할 수 있는지 제한된 수만큼 검사한다.
+    private bool CanReachSafety()
+    {
+        var pending = new Stack<(Vector2Int[] Body, int Depth)>();
+        var seen = new HashSet<Vector2Int[]>(BodyComparer.Instance);
+        int maxDepth = (int)Math.Min(tileCount, (long)simulatedBody.Count * 2);
+        pending.Push((simulatedBody.ToArray(), 0));
+        int examined = 0;
+        while (pending.Count > 0 && examined++ < MaxEscapeStates)
+        {
+            var state = pending.Pop();
+            ResetSimulation(state.Body);
+            Vector2Int head = state.Body[state.Body.Length - 1];
+            if (state.Depth > 0 && EvaluateSafety(head, out _)) return true;
+            if (state.Depth >= maxDepth) continue;
+
+            for (int i = Directions.Length - 1; i >= 0; i--)
+            {
+                Vector2Int next = head + Directions[i];
+                if (!CanMove(next)) continue;
+                var moved = new Vector2Int[state.Body.Length];
+                Array.Copy(state.Body, 1, moved, 0, moved.Length - 1);
+                moved[moved.Length - 1] = next;
+                if (seen.Add(moved)) pending.Push((moved, state.Depth + 1));
+            }
+        }
+        return false;
+    }
+
     // 경로 시뮬레이션: BFS로 구한 경로를 순서대로 실행하며 충돌과 먹이 획득을 검증
     private bool SimulatePath(Vector2Int head, Vector2Int food, out int distance)
     {
@@ -297,8 +532,7 @@ public sealed class SnakeAI
         {
             Vector2Int next = path.Pop();
             bool grows = next == food;
-            if (!CanMove(next, grows)) return false;
-            SimulateMove(next, grows);
+            if (!TrySimulateMove(next, grows)) return false;
         }
         return true;
     }
@@ -319,10 +553,10 @@ public sealed class SnakeAI
         // 첫 이동으로 먹이를 획득했다면 동일한 상태의 DFS 결과를 재사용
         if (head == food.Value)
         {
-            if (!safe) return false;
+            if (!safe && !CanReachSafety()) return false;
         }
         else if (!SimulatePath(head, food.Value, out foodDistance) ||
-                 !EvaluateSafety(food.Value, out foodSafetyScore))
+                 (!EvaluateSafety(food.Value, out foodSafetyScore) && !CanReachSafety()))
             return false;
 
         // 먹이 거리 점수: 이동 거리를 맵 크기로 정규화하고 FoodWeight를 곱해 안전성 점수에 합산
