@@ -78,15 +78,17 @@ public sealed class SnakeAI
         }
     }
 
-    // 안전성을 확인한 먹이 경로를 매 이동마다 바꾸지 않고 끝까지 따른다.
+    // 안전성을 확인한 먹이 경로를 매 이동마다 바꾸지 않고 끝까지 따른다
     private readonly Queue<Vector2Int> foodPlan = new Queue<Vector2Int>();
     private readonly Queue<Vector2Int> expectedBody = new Queue<Vector2Int>();
     private Vector2Int plannedSize;
     private Vector2Int? plannedFood;
 
+
     // 후보 이동에 따른 몸통 변화와 충돌 여부를 확인하는 자료구조
     private readonly Queue<Vector2Int> simulatedBody = new Queue<Vector2Int>();             // 가상 이동 시뮬레이션 - 꼬리부터 머리까지 몸통 좌표를 선입선출로 관리
     private readonly HashSet<Vector2Int> simulatedCells = new HashSet<Vector2Int>();        // 충돌 검사 - 몸통의 좌표 조회
+
 
     // 먹이 경로 탐색, 생존 공간 분석, 이동 방향 비교에 사용하는 자료구조
     private readonly HashSet<Vector2Int> visited = new HashSet<Vector2Int>();               // BFS, DFS - 방문한 좌표를 기록하여 중복 탐색 방지
@@ -98,6 +100,11 @@ public sealed class SnakeAI
     private Vector2Int size;
     private int tileCount;
 
+
+    /// <summary>
+    /// BFS 탐색 / DFS 탐색 / BFS 최단 경로
+    /// 현재 점유 상태에서 탐색한 결과를 화면에 표시하기 위한 데이터
+    /// </summary>
     public sealed class AnalysisSnapshot
     {
         public IReadOnlyList<Vector2Int> BfsVisited { get; internal set; }
@@ -108,6 +115,13 @@ public sealed class SnakeAI
         public bool TailReachable { get; internal set; }
     }
 
+
+    /// <summary>
+    /// 현재 보드의 먹이 경로와 이동 가능 공간을 분석한다
+    /// </summary>
+    /// <param name="boardSize" > 보드의 가로와 세로 칸 수 </param>
+    /// <param name="body"      > 꼬리부터 머리까지 순서대로 담은 몸통 좌표 </param>
+    /// <param name="food"      > 현재 먹이 좌표, 먹이가 없으면 null </param>
     public AnalysisSnapshot Analyze(Vector2Int boardSize, Queue<Vector2Int> body, Vector2Int? food)
     {
         if (!TryInitialize(boardSize, body, food, out Vector2Int head)) return null;
@@ -128,6 +142,15 @@ public sealed class SnakeAI
         };
     }
 
+
+    /// <summary>
+    /// 유효한 기존 계획을 따르거나, 현재 보드에서 다음 한 칸의 이동 방향을 선택한다
+    /// </summary>
+    /// <param name="boardSize">    보드의 가로와 세로 칸 수 </param>
+    /// <param name="body">         꼬리부터 머리까지 순서대로 담은 몸통 좌표, 호출 중에는 변경하지 않는다 </param>
+    /// <param name="food">         현재 먹이 좌표, 먹이가 없으면 null </param>
+    /// <param name="direction">    선택한 상하좌우 방향, 실패하면 Vector2Int.zero </param>
+    /// <returns> 이동을 골랐으면 true 반환 / 입력이 유효하지 않거나 이동할 수 없으면 false </returns>
     public bool TryGetNextDirection(Vector2Int boardSize, Queue<Vector2Int> body, Vector2Int? food, out Vector2Int direction)
     {
         direction = Vector2Int.zero;
@@ -185,7 +208,7 @@ public sealed class SnakeAI
             }
         }
 
-        // 고정된 몸통으로는 경로가 없거나 위험해 보여도, 꼬리가 이동하면 안전한 길이 열릴 수 있다.
+        // 고정된 몸통으로는 경로가 없거나 위험해 보여도, 꼬리가 이동하면 안전한 길이 열린다
         if (found && !bestSafeFood && food.HasValue && TryPlanMovingFood(body, food.Value, out Vector2Int plannedDirection))
         {
             direction = plannedDirection;
@@ -489,7 +512,7 @@ public sealed class SnakeAI
     }
 
     // 먹이 도착 시의 고정된 몸통만으로 탈락시키지 않고, 실제로 몸통을 이동시켜
-    // 기존 안전 조건을 만족하는 탈출 상태까지 도달할 수 있는지 제한된 수만큼 검사한다.
+    // 기존 안전 조건을 만족하는 탈출 상태까지 도달할 수 있는지 제한된 수만큼 검사한다
     private bool CanReachSafety()
     {
         var pending = new Stack<(Vector2Int[] Body, int Depth)>();
