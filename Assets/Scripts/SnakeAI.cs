@@ -3,7 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
-/// BFS로 먹이 경로를 찾고 DFS로 생존 공간을 평가하여 다음 이동 방향을 결정
+/// [ 핵심 로직 ] 
+/// BFS로 먹이 경로를 찾고 DFS로 생존 공간을 평가하여 다음 이동 방향을 결정한다
 /// 후보별 가상 이동과 가중치 비교를 수행하며 실제 몸통은 변경하지 않음
 ///
 /// 사용 알고리즘 및 구현 함수
