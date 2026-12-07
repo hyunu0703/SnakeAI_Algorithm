@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: 23f17c3cfb8de144ebc88a35eede9fb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7120539635782411469
+    second: ToggleOn_0
+  - first:
+      213: 7923679107140184825
+    second: ToggleOn_1
+  - first:
+      213: 6746636547585391058
+    second: ToggleOn_2
+  - first:
+      213: 5668307940830533200
+    second: ToggleOn_3
+  - first:
+      213: 8994605561524057377
+    second: ToggleOn_4
+  - first:
+      213: -8285994488609121847
+    second: ToggleOn_5
+  - first:
+      213: -4941714800690583635
+    second: ToggleOn_6
+  - first:
+      213: -9051976209483281188
+    second: ToggleOn_7
+  - first:
+      213: 4741566325725846491
+    second: ToggleOn_8
+  - first:
+      213: -4740816314121205098
+    second: ToggleOn_9
+  - first:
+      213: -6565569562723345592
+    second: ToggleOn_10
+  - first:
+      213: -9150730179395092587
+    second: ToggleOn_11
+  - first:
+      213: -2625148965528871586
+    second: ToggleOn_12
+  - first:
+      213: 6790255577118713412
+    second: ToggleOn_13
+  - first:
+      213: 7014343823912461788
+    second: ToggleOn_14
+  - first:
+      213: 3515027479007938676
+    second: ToggleOn_15
+  - first:
+      213: 1042423126157176041
+    second: ToggleOn_16
+  - first:
+      213: 3364541604689056347
+    second: ToggleOn_17
+  - first:
+      213: 4318669102303259182
+    second: ToggleOn_18
+  - first:
+      213: 2730966250978201265
+    second: ToggleOn_19
+  - first:
+      213: 5688602641728465921
+    second: ToggleOn_20
+  - first:
+      213: -7059145667987817025
+    second: ToggleOn_21
+  - first:
+      213: 8223240947680618939
+    second: ToggleOn_22
+  - first:
+      213: -6622204345625895837
+    second: ToggleOn_23
+  - first:
+      213: -4440776271640435085
+    second: ToggleOn_24
+  - first:
+      213: 4312243555214990927
+    second: ToggleOn_25
+  - first:
+      213: -7020039999508095671
+    second: ToggleOn_26
+  - first:
+      213: -1547961532182198483
+    second: ToggleOn_27
+  - first:
+      213: 7220361003246234258
+    second: ToggleOn_28
+  - first:
+      213: -4010040587219043369
+    second: ToggleOn_29
+  - first:
+      213: -5534489385717830295
+    second: ToggleOn_30
+  - first:
+      213: -7791689692587582252
+    second: ToggleOn_31
+  - first:
+      213: -7456275881505764874
+    second: ToggleOn_32
+  - first:
+      213: -1521859797771199191
+    second: ToggleOn_33
+  - first:
+      213: -7609464909912179657
+    second: ToggleOn_34
+  - first:
+      213: 1997775679964224313
+    second: ToggleOn_35
+  - first:
+      213: 8443398351959022584
+    second: ToggleOn_36
+  - first:
+      213: 3224100764686647127
+    second: ToggleOn_37
+  - first:
+      213: -4675210248750368088
+    second: ToggleOn_38
+  - first:
+      213: 4649040829663807156
+    second: ToggleOn_39
+  - first:
+      213: 4498497044375009123
+    second: ToggleOn_40
+  - first:
+      213: 7156988576263573084
+    second: ToggleOn_41
+  - first:
+      213: 8203913337077518968
+    second: ToggleOn_42
+  - first:
+      213: -6929000783135010103
+    second: ToggleOn_43
+  - first:
+      213: -4910507960199752279
+    second: ToggleOn_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 0
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ToggleOn_0
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 814
+        width: 21
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33b99107de2ce2d90800000000000000
+      internalID: -7120539635782411469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_1
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 838
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa664f9a2096fd60800000000000000
+      internalID: 7923679107140184825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_2
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 850
+        width: 36
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9be7fd13ed0ad50800000000000000
+      internalID: 6746636547585391058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_3
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 775
+        width: 60
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056daba4a00e9ae40800000000000000
+      internalID: 5668307940830533200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_4
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 846
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125f46d4a1243dc70800000000000000
+      internalID: 8994605561524057377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_5
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 827
+        width: 67
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9db97e9eb320d80800000000000000
+      internalID: -8285994488609121847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_6
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 805
+        width: 26
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da72c8332908b6bb0800000000000000
+      internalID: -4941714800690583635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_7
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 809
+        width: 100
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc467ec89be06280800000000000000
+      internalID: -9051976209483281188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_8
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 814
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbd7db837d6dc140800000000000000
+      internalID: 4741566325725846491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_9
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 805
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69acd632eac353eb0800000000000000
+      internalID: -4740816314121205098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_10
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 791
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b12c1c44962e4a0800000000000000
+      internalID: -6565569562723345592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_11
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 837
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f75bd6263120180800000000000000
+      internalID: -9150730179395092587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_12
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 791
+        width: 83
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5dda2bace8919bd0800000000000000
+      internalID: -2625148965528871586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 0
+        width: 1554
+        height: 822
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446a6489875db3e50800000000000000
+      internalID: 6790255577118713412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_14
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 813
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5e1c45b84f75160800000000000000
+      internalID: 7014343823912461788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_15
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 809
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47841066ed2e7c030800000000000000
+      internalID: 3515027479007938676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_16
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 813
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec204c6f4e677e00800000000000000
+      internalID: 1042423126157176041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_17
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 807
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52938b63c041be20800000000000000
+      internalID: 3364541604689056347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_18
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 785
+        width: 19
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aad31daaefeeb30800000000000000
+      internalID: 4318669102303259182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_19
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 797
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bec223065756e520800000000000000
+      internalID: 2730966250978201265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_20
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 807
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ce29096f9f1fe40800000000000000
+      internalID: 5688602641728465921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_21
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 779
+        width: 25
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd39d97a60e80e90800000000000000
+      internalID: -7059145667987817025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_22
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 810
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb923f4c212de1270800000000000000
+      internalID: 8223240947680618939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_23
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 795
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c9beccb343914a0800000000000000
+      internalID: -6622204345625895837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_24
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 805
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37663e952813f52c0800000000000000
+      internalID: -4440776271640435085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_25
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 784
+        width: 63
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e9e8d8aaa28db30800000000000000
+      internalID: 4312243555214990927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_26
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 795
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d594070dec39e90800000000000000
+      internalID: -7020039999508095671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_27
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 799
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d278f4c1039848ae0800000000000000
+      internalID: -1547961532182198483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_28
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 789
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a239cc310e33460800000000000000
+      internalID: 7220361003246234258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_29
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 789
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbf8eff4597958c0800000000000000
+      internalID: -4010040587219043369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_30
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 789
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d6e170a3b8133b0800000000000000
+      internalID: -5534489385717830295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_31
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 799
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc9e39b18b5ed390800000000000000
+      internalID: -7791689692587582252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_32
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 771
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9498f379cf58890800000000000000
+      internalID: -7456275881505764874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_33
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 789
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d56ebb39441eae0800000000000000
+      internalID: -1521859797771199191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_34
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 773
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c72e92bffb56690800000000000000
+      internalID: -7609464909912179657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_35
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 777
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b9e21756689bb10800000000000000
+      internalID: 1997775679964224313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_36
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 749
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fbd2a9e01afc2570800000000000000
+      internalID: 8443398351959022584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_37
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 749
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f763f309e4ebc20800000000000000
+      internalID: 3224100764686647127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_38
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 744
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaf7f09c015e1fb0800000000000000
+      internalID: -4675210248750368088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_39
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 744
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6066eb006b48040800000000000000
+      internalID: 4649040829663807156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_40
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 743
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367fd115a3fdd6e30800000000000000
+      internalID: 4498497044375009123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_41
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 652
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e08b5d03bb25360800000000000000
+      internalID: 7156988576263573084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_42
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 222
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8725890c6b72ad170800000000000000
+      internalID: 8203913337077518968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_43
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 74
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c295d8cf7e37df90800000000000000
+      internalID: -6929000783135010103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ToggleOn_44
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 65
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5d095f60f5adbb0800000000000000
+      internalID: -4910507960199752279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ToggleOn_0: -7120539635782411469
+      ToggleOn_1: 7923679107140184825
+      ToggleOn_10: -6565569562723345592
+      ToggleOn_11: -9150730179395092587
+      ToggleOn_12: -2625148965528871586
+      ToggleOn_13: 6790255577118713412
+      ToggleOn_14: 7014343823912461788
+      ToggleOn_15: 3515027479007938676
+      ToggleOn_16: 1042423126157176041
+      ToggleOn_17: 3364541604689056347
+      ToggleOn_18: 4318669102303259182
+      ToggleOn_19: 2730966250978201265
+      ToggleOn_2: 6746636547585391058
+      ToggleOn_20: 5688602641728465921
+      ToggleOn_21: -7059145667987817025
+      ToggleOn_22: 8223240947680618939
+      ToggleOn_23: -6622204345625895837
+      ToggleOn_24: -4440776271640435085
+      ToggleOn_25: 4312243555214990927
+      ToggleOn_26: -7020039999508095671
+      ToggleOn_27: -1547961532182198483
+      ToggleOn_28: 7220361003246234258
+      ToggleOn_29: -4010040587219043369
+      ToggleOn_3: 5668307940830533200
+      ToggleOn_30: -5534489385717830295
+      ToggleOn_31: -7791689692587582252
+      ToggleOn_32: -7456275881505764874
+      ToggleOn_33: -1521859797771199191
+      ToggleOn_34: -7609464909912179657
+      ToggleOn_35: 1997775679964224313
+      ToggleOn_36: 8443398351959022584
+      ToggleOn_37: 3224100764686647127
+      ToggleOn_38: -4675210248750368088
+      ToggleOn_39: 4649040829663807156
+      ToggleOn_4: 8994605561524057377
+      ToggleOn_40: 4498497044375009123
+      ToggleOn_41: 7156988576263573084
+      ToggleOn_42: 8203913337077518968
+      ToggleOn_43: -6929000783135010103
+      ToggleOn_44: -4910507960199752279
+      ToggleOn_5: -8285994488609121847
+      ToggleOn_6: -4941714800690583635
+      ToggleOn_7: -9051976209483281188
+      ToggleOn_8: 4741566325725846491
+      ToggleOn_9: -4740816314121205098
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

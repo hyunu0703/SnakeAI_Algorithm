@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 6d06df0aa1e90064eb6a38eb68219ad6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2780540300400067551
+    second: Checkmark_0
+  - first:
+      213: -8786284156296452713
+    second: Checkmark_1
+  - first:
+      213: -32803517627597584
+    second: Checkmark_2
+  - first:
+      213: 4181028748226719876
+    second: Checkmark_3
+  - first:
+      213: -5768501226188382377
+    second: Checkmark_4
+  - first:
+      213: 5510486805012505042
+    second: Checkmark_5
+  - first:
+      213: -6508787788552558693
+    second: Checkmark_6
+  - first:
+      213: -5847617389887402797
+    second: Checkmark_7
+  - first:
+      213: 4744460588863325702
+    second: Checkmark_8
+  - first:
+      213: -3015109049567334029
+    second: Checkmark_9
+  - first:
+      213: -8570850685370168461
+    second: Checkmark_10
+  - first:
+      213: -8085987710131076559
+    second: Checkmark_11
+  - first:
+      213: -6938797335214025194
+    second: Checkmark_12
+  - first:
+      213: -3079506980859229521
+    second: Checkmark_13
+  - first:
+      213: 7201194571443911932
+    second: Checkmark_14
+  - first:
+      213: -1899031877639939973
+    second: Checkmark_15
+  - first:
+      213: -4853356789991101085
+    second: Checkmark_16
+  - first:
+      213: -4209200133807511984
+    second: Checkmark_17
+  - first:
+      213: -8492113977321717019
+    second: Checkmark_18
+  - first:
+      213: -2907248566165507214
+    second: Checkmark_19
+  - first:
+      213: 4152788234443423032
+    second: Checkmark_20
+  - first:
+      213: -7488392603057893521
+    second: Checkmark_21
+  - first:
+      213: 4779878382145148618
+    second: Checkmark_22
+  - first:
+      213: -8669239690616571304
+    second: Checkmark_23
+  - first:
+      213: -4031222262485749368
+    second: Checkmark_24
+  - first:
+      213: -9069244007333759314
+    second: Checkmark_25
+  - first:
+      213: -1178684806507964669
+    second: Checkmark_26
+  - first:
+      213: -4289298881411012721
+    second: Checkmark_27
+  - first:
+      213: -3638288680785845559
+    second: Checkmark_28
+  - first:
+      213: -9135326076720346675
+    second: Checkmark_29
+  - first:
+      213: -8405250235260849802
+    second: Checkmark_30
+  - first:
+      213: -3899148096795621420
+    second: Checkmark_31
+  - first:
+      213: -3858440809365309239
+    second: Checkmark_32
+  - first:
+      213: -2954876015642335617
+    second: Checkmark_33
+  - first:
+      213: 5917859434419280984
+    second: Checkmark_34
+  - first:
+      213: -5841093495184223202
+    second: Checkmark_35
+  - first:
+      213: -7295819659847098556
+    second: Checkmark_36
+  - first:
+      213: 4928414406197553287
+    second: Checkmark_37
+  - first:
+      213: 7589921129558936778
+    second: Checkmark_38
+  - first:
+      213: 580489161931061841
+    second: Checkmark_39
+  - first:
+      213: -4276596111229181916
+    second: Checkmark_40
+  - first:
+      213: 8979276886269124361
+    second: Checkmark_41
+  - first:
+      213: 2331316565122112877
+    second: Checkmark_42
+  - first:
+      213: 3216028599612918045
+    second: Checkmark_43
+  - first:
+      213: 2653752684665252298
+    second: Checkmark_44
+  - first:
+      213: 7112272711713769132
+    second: Checkmark_45
+  - first:
+      213: 3152968140431480019
+    second: Checkmark_46
+  - first:
+      213: -3178863908775955676
+    second: Checkmark_47
+  - first:
+      213: -6937324492982490447
+    second: Checkmark_48
+  - first:
+      213: -7557624179338705877
+    second: Checkmark_49
+  - first:
+      213: 8677938206928525180
+    second: Checkmark_50
+  - first:
+      213: 7132552685754239752
+    second: Checkmark_51
+  - first:
+      213: 7429132879614689286
+    second: Checkmark_52
+  - first:
+      213: -7735621411343189297
+    second: Checkmark_53
+  - first:
+      213: 4912038929993875306
+    second: Checkmark_54
+  - first:
+      213: -2896462993985984559
+    second: Checkmark_55
+  - first:
+      213: -2763186225380923344
+    second: Checkmark_56
+  - first:
+      213: -4980433843795898475
+    second: Checkmark_57
+  - first:
+      213: 8581018711539831468
+    second: Checkmark_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 0
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Checkmark_0
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 1140
+        width: 104
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd30109dba6769620800000000000000
+      internalID: 2780540300400067551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_1
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1187
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795ae409c19d01680800000000000000
+      internalID: -8786284156296452713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_2
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1136
+        width: 215
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc7c60ef557b8ff0800000000000000
+      internalID: -32803517627597584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_3
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1151
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480ffb59e7ff50a30800000000000000
+      internalID: 4181028748226719876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_4
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1156
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fd2a692ba22ffa0800000000000000
+      internalID: -5768501226188382377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_5
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1124
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d16f38ad8e297c40800000000000000
+      internalID: 5510486805012505042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_6
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1108
+        width: 54
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97ace8cdf32ca5a0800000000000000
+      internalID: -6508787788552558693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 1241
+        height: 1061
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc4d5547f619dea0800000000000000
+      internalID: -5847617389887402797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_8
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1140
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6060a02b4c5b7d140800000000000000
+      internalID: 4744460588863325702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_9
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1126
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371397d4b4e2826d0800000000000000
+      internalID: -3015109049567334029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_10
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1126
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b099346b83e0980800000000000000
+      internalID: -8570850685370168461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_11
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1120
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132867fd40dc8cf80800000000000000
+      internalID: -8085987710131076559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_12
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6161422469074bf90800000000000000
+      internalID: -6938797335214025194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_13
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1126
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faacc8287b46345d0800000000000000
+      internalID: -3079506980859229521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_14
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1126
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcb2652f48cfe360800000000000000
+      internalID: 7201194571443911932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_15
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 1124
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78d02c919845a5e0800000000000000
+      internalID: -1899031877639939973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_16
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1124
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36da954b6b965acb0800000000000000
+      internalID: -4853356789991101085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_17
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1118
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05660e397cae595c0800000000000000
+      internalID: -4209200133807511984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_18
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1086
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e20c9da453f52a80800000000000000
+      internalID: -8492113977321717019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_19
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1107
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273f0f315d067a7d0800000000000000
+      internalID: -2907248566165507214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_20
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1098
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dfb6595eaa1a930800000000000000
+      internalID: 4152788234443423032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_21
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1093
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f421c4a92e31890800000000000000
+      internalID: -7488392603057893521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_22
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1094
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6945d401a855240800000000000000
+      internalID: 4779878382145148618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_23
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1094
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85af418de6ca0b780800000000000000
+      internalID: -8669239690616571304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_24
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1087
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881f3e9e5b83e08c0800000000000000
+      internalID: -4031222262485749368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_25
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1100
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6f78150a2932280800000000000000
+      internalID: -9069244007333759314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_26
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 1062
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30751f5d96874afe0800000000000000
+      internalID: -1178684806507964669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_27
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1060
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87240e94695974c0800000000000000
+      internalID: -4289298881411012721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_28
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 1044
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c26f67a8b3328dc0800000000000000
+      internalID: -3638288680785845559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_29
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1051
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc988b1955dc83180800000000000000
+      internalID: -9135326076720346675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_30
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1046
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6713207a17d8a5b80800000000000000
+      internalID: -8405250235260849802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_31
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1050
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d74bdbe67173e9c0800000000000000
+      internalID: -3899148096795621420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_32
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1024
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8f8ead680147ac0800000000000000
+      internalID: -3858440809365309239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_33
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 841
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76215c5beb2ef6d0800000000000000
+      internalID: -2954876015642335617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_34
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 803
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c514b2dc5702250800000000000000
+      internalID: 5917859434419280984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_35
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 809
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1413bfd96440fea0800000000000000
+      internalID: -5841093495184223202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 755
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f908d9caa00ca90800000000000000
+      internalID: -7295819659847098556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_37
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 741
+        width: 94
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788a2536ace356440800000000000000
+      internalID: 4928414406197553287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_38
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 740
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc8790ed01d45960800000000000000
+      internalID: 7589921129558936778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_39
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 676
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a7dd431df4e0800800000000000000
+      internalID: 580489161931061841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_40
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 644
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4202e56ce7a76a4c0800000000000000
+      internalID: -4276596111229181916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_41
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 626
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f52f9f0cccc9c70800000000000000
+      internalID: 8979276886269124361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_42
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 616
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d561b60108a5020800000000000000
+      internalID: 2331316565122112877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_43
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 570
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19cc6bd8f0a1ac20800000000000000
+      internalID: 3216028599612918045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_44
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 574
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9263ba10604d420800000000000000
+      internalID: 2653752684665252298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_45
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 554
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6476f495ed3b260800000000000000
+      internalID: 7112272711713769132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_46
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 530
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4da8e81d791cb20800000000000000
+      internalID: 3152968140431480019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_47
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 530
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42379180e1862e3d0800000000000000
+      internalID: -3178863908775955676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_48
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 449
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba6920112ca9bf90800000000000000
+      internalID: -6937324492982490447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_49
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 419
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b240d94d9dced1790800000000000000
+      internalID: -7557624179338705877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_50
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 389
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77d3ce42da3e6870800000000000000
+      internalID: 8677938206928525180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_51
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 387
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80bc328b0eaebf260800000000000000
+      internalID: 7132552685754239752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_52
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 256
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600cb962ef4991760800000000000000
+      internalID: 7429132879614689286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_53
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 204
+        width: 47
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcabbfbbf4d85a490800000000000000
+      internalID: -7735621411343189297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_54
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 210
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fbc29b1611b2440800000000000000
+      internalID: 4912038929993875306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_55
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 214
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7a66ac042bdc7d0800000000000000
+      internalID: -2896462993985984559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_56
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 200
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038eaeb94c037a9d0800000000000000
+      internalID: -2763186225380923344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_57
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 193
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f46397ec1f1eab0800000000000000
+      internalID: -4980433843795898475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Checkmark_58
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 128
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2df40dd07e51770800000000000000
+      internalID: 8581018711539831468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Checkmark_0: 2780540300400067551
+      Checkmark_1: -8786284156296452713
+      Checkmark_10: -8570850685370168461
+      Checkmark_11: -8085987710131076559
+      Checkmark_12: -6938797335214025194
+      Checkmark_13: -3079506980859229521
+      Checkmark_14: 7201194571443911932
+      Checkmark_15: -1899031877639939973
+      Checkmark_16: -4853356789991101085
+      Checkmark_17: -4209200133807511984
+      Checkmark_18: -8492113977321717019
+      Checkmark_19: -2907248566165507214
+      Checkmark_2: -32803517627597584
+      Checkmark_20: 4152788234443423032
+      Checkmark_21: -7488392603057893521
+      Checkmark_22: 4779878382145148618
+      Checkmark_23: -8669239690616571304
+      Checkmark_24: -4031222262485749368
+      Checkmark_25: -9069244007333759314
+      Checkmark_26: -1178684806507964669
+      Checkmark_27: -4289298881411012721
+      Checkmark_28: -3638288680785845559
+      Checkmark_29: -9135326076720346675
+      Checkmark_3: 4181028748226719876
+      Checkmark_30: -8405250235260849802
+      Checkmark_31: -3899148096795621420
+      Checkmark_32: -3858440809365309239
+      Checkmark_33: -2954876015642335617
+      Checkmark_34: 5917859434419280984
+      Checkmark_35: -5841093495184223202
+      Checkmark_36: -7295819659847098556
+      Checkmark_37: 4928414406197553287
+      Checkmark_38: 7589921129558936778
+      Checkmark_39: 580489161931061841
+      Checkmark_4: -5768501226188382377
+      Checkmark_40: -4276596111229181916
+      Checkmark_41: 8979276886269124361
+      Checkmark_42: 2331316565122112877
+      Checkmark_43: 3216028599612918045
+      Checkmark_44: 2653752684665252298
+      Checkmark_45: 7112272711713769132
+      Checkmark_46: 3152968140431480019
+      Checkmark_47: -3178863908775955676
+      Checkmark_48: -6937324492982490447
+      Checkmark_49: -7557624179338705877
+      Checkmark_5: 5510486805012505042
+      Checkmark_50: 8677938206928525180
+      Checkmark_51: 7132552685754239752
+      Checkmark_52: 7429132879614689286
+      Checkmark_53: -7735621411343189297
+      Checkmark_54: 4912038929993875306
+      Checkmark_55: -2896462993985984559
+      Checkmark_56: -2763186225380923344
+      Checkmark_57: -4980433843795898475
+      Checkmark_58: 8581018711539831468
+      Checkmark_6: -6508787788552558693
+      Checkmark_7: -5847617389887402797
+      Checkmark_8: 4744460588863325702
+      Checkmark_9: -3015109049567334029
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

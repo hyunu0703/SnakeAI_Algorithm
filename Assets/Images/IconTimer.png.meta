@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 70c58222dbe48a24d99afba3ec21723b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5633149718599748814
+    second: IconTimer_0
+  - first:
+      213: 85799729273317715
+    second: IconTimer_1
+  - first:
+      213: 1774464551866904471
+    second: IconTimer_2
+  - first:
+      213: -8519484798278407822
+    second: IconTimer_3
+  - first:
+      213: 6893670342443799495
+    second: IconTimer_4
+  - first:
+      213: 4295502974608331393
+    second: IconTimer_5
+  - first:
+      213: 971784539967771186
+    second: IconTimer_6
+  - first:
+      213: -450149500335864540
+    second: IconTimer_7
+  - first:
+      213: 8637949692233330574
+    second: IconTimer_8
+  - first:
+      213: 3940121312964507445
+    second: IconTimer_9
+  - first:
+      213: 4078980633701649938
+    second: IconTimer_10
+  - first:
+      213: -8529618784970695284
+    second: IconTimer_11
+  - first:
+      213: 7935803923558423220
+    second: IconTimer_12
+  - first:
+      213: -7859012051170968558
+    second: IconTimer_13
+  - first:
+      213: -4625052775397937441
+    second: IconTimer_14
+  - first:
+      213: 6979493566657588285
+    second: IconTimer_15
+  - first:
+      213: 5947048184221074812
+    second: IconTimer_16
+  - first:
+      213: 4668562339082956005
+    second: IconTimer_17
+  - first:
+      213: -811786991394165780
+    second: IconTimer_18
+  - first:
+      213: 5099208632327876857
+    second: IconTimer_19
+  - first:
+      213: 1527159177778141945
+    second: IconTimer_20
+  - first:
+      213: 450362174336044527
+    second: IconTimer_21
+  - first:
+      213: -6549889860137698427
+    second: IconTimer_22
+  - first:
+      213: 350334080784345938
+    second: IconTimer_23
+  - first:
+      213: -4786687098281438576
+    second: IconTimer_24
+  - first:
+      213: -5205658383923942088
+    second: IconTimer_25
+  - first:
+      213: 1314859269904203443
+    second: IconTimer_26
+  - first:
+      213: 2113378370943679200
+    second: IconTimer_27
+  - first:
+      213: -3338722301407591838
+    second: IconTimer_28
+  - first:
+      213: 1915411410472193419
+    second: IconTimer_29
+  - first:
+      213: -5123502163414972516
+    second: IconTimer_30
+  - first:
+      213: 8615532305604891109
+    second: IconTimer_31
+  - first:
+      213: 5757585549848418564
+    second: IconTimer_32
+  - first:
+      213: -3744158868956750801
+    second: IconTimer_33
+  - first:
+      213: -5078346993090408545
+    second: IconTimer_34
+  - first:
+      213: 1128931276994560765
+    second: IconTimer_35
+  - first:
+      213: -3012760822729223146
+    second: IconTimer_36
+  - first:
+      213: -1540052192482301727
+    second: IconTimer_37
+  - first:
+      213: -1680112583488462705
+    second: IconTimer_38
+  - first:
+      213: -1665697670934698510
+    second: IconTimer_39
+  - first:
+      213: 4148188671237962195
+    second: IconTimer_40
+  - first:
+      213: 2357675997642512552
+    second: IconTimer_41
+  - first:
+      213: -5329517524926511107
+    second: IconTimer_42
+  - first:
+      213: -7396313937063660016
+    second: IconTimer_43
+  - first:
+      213: -1228981351131059188
+    second: IconTimer_44
+  - first:
+      213: -7810854836026899704
+    second: IconTimer_45
+  - first:
+      213: -1545031191053404249
+    second: IconTimer_46
+  - first:
+      213: -7148689652372537454
+    second: IconTimer_47
+  - first:
+      213: -55450319893157244
+    second: IconTimer_48
+  - first:
+      213: 6058210762845179283
+    second: IconTimer_49
+  - first:
+      213: 8775685885735628040
+    second: IconTimer_50
+  - first:
+      213: 430775244913959561
+    second: IconTimer_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 2
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IconTimer_0
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1199
+        width: 60
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecccab7c2d7fc2e40800000000000000
+      internalID: 5633149718599748814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_1
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 1203
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35929213662d03100800000000000000
+      internalID: 85799729273317715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_2
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 1211
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fac80cb1a20a810800000000000000
+      internalID: 1774464551866904471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_3
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 1163
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2796641d6b5b4c980800000000000000
+      internalID: -8519484798278407822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_4
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1191
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c31208f6ac3baf50800000000000000
+      internalID: 6893670342443799495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_5
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1163
+        width: 24
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182d9256231bc9b30800000000000000
+      internalID: 4295502974608331393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_6
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1162
+        width: 68
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232defee3e87c7d00800000000000000
+      internalID: 971784539967771186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_7
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1169
+        width: 44
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42549a81a6fb0c9f0800000000000000
+      internalID: -450149500335864540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_8
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1193
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f2341ba7920e770800000000000000
+      internalID: 8637949692233330574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_9
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1171
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537f13f557f1ea630800000000000000
+      internalID: 3940121312964507445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_10
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1187
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e0c7566437b9830800000000000000
+      internalID: 4078980633701649938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 1085
+        height: 1167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d925c28e4b0a980800000000000000
+      internalID: -8529618784970695284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_12
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 1161
+        width: 56
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bad9de6f93a12e60800000000000000
+      internalID: 7935803923558423220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_13
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 1161
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21cb074ad2e2fe290800000000000000
+      internalID: -7859012051170968558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_14
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1157
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdea8fe510380dfb0800000000000000
+      internalID: -4625052775397937441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_15
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cefb08b642cd060800000000000000
+      internalID: 6979493566657588285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_16
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1148
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7501a290d8288250800000000000000
+      internalID: 5947048184221074812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_17
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1136
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec6ec856b01ac040800000000000000
+      internalID: 4668562339082956005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_18
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1128
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebeaa84804fbb4f0800000000000000
+      internalID: -811786991394165780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 729
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0328dfb3704c640800000000000000
+      internalID: 5099208632327876857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_20
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 639
+        width: 146
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa91f25e2f813510800000000000000
+      internalID: 1527159177778141945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_21
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 739
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed829de202004600800000000000000
+      internalID: 450362174336044527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_22
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 623
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b3f8000ed1a15a0800000000000000
+      internalID: -6549889860137698427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_23
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 834
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b2dd58df2acd400800000000000000
+      internalID: 350334080784345938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_24
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 659
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0925dffe175429db0800000000000000
+      internalID: -4786687098281438576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_25
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 713
+        width: 55
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ded24d749c1c7b0800000000000000
+      internalID: -5205658383923942088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_26
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 737
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bef4402a815f3210800000000000000
+      internalID: 1314859269904203443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_27
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 840
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea77146e6a345d10800000000000000
+      internalID: 2113378370943679200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_28
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 753
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2620de491c97aa1d0800000000000000
+      internalID: -3338722301407591838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_29
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 657
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dccef8788e49a10800000000000000
+      internalID: 1915411410472193419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_30
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 729
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9784b78de9a5e8b0800000000000000
+      internalID: -5123502163414972516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_31
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 601
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e15b722cf4809770800000000000000
+      internalID: 8615532305604891109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_32
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 577
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40913a67d8d07ef40800000000000000
+      internalID: 5757585549848418564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 529
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c543998531a0cc0800000000000000
+      internalID: -3744158868956750801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 431
+        width: 128
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f4ca6e0561689b0800000000000000
+      internalID: -5078346993090408545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_35
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 470
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2c61dd305caaf00800000000000000
+      internalID: 1128931276994560765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_36
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 410
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614d2087ef58036d0800000000000000
+      internalID: -3012760822729223146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_37
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 450
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8e783c0b2a0aae0800000000000000
+      internalID: -1540052192482301727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_38
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 340
+        width: 46
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80a186c18a0fa8e0800000000000000
+      internalID: -1680112583488462705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_39
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 328
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5edb42bc042e8e0800000000000000
+      internalID: -1665697670934698510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_40
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 330
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d930725e93519930800000000000000
+      internalID: 4148188671237962195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_41
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 192
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a852fe04d528b020800000000000000
+      internalID: 2357675997642512552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_42
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 232
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7498e4c00c906b0800000000000000
+      internalID: -5329517524926511107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_43
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 218
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016bc0e59a30b5990800000000000000
+      internalID: -7396313937063660016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_44
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 210
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ce04af8f7c1fee0800000000000000
+      internalID: -1228981351131059188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_45
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 106
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803897a09e44a9390800000000000000
+      internalID: -7810854836026899704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_46
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 99
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7fc525152fe8ae0800000000000000
+      internalID: -1545031191053404249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_47
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 100
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ff2d4f2a0cacc90800000000000000
+      internalID: -7148689652372537454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_48
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 39
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a26145a300b3ff0800000000000000
+      internalID: -55450319893157244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_49
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 66
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dc5dd4796131450800000000000000
+      internalID: 6058210762845179283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_50
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 31
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d6ea741df79c970800000000000000
+      internalID: 8775685885735628040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconTimer_51
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 23
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982e02b8dcb6af500800000000000000
+      internalID: 430775244913959561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IconTimer_0: 5633149718599748814
+      IconTimer_1: 85799729273317715
+      IconTimer_10: 4078980633701649938
+      IconTimer_11: -8529618784970695284
+      IconTimer_12: 7935803923558423220
+      IconTimer_13: -7859012051170968558
+      IconTimer_14: -4625052775397937441
+      IconTimer_15: 6979493566657588285
+      IconTimer_16: 5947048184221074812
+      IconTimer_17: 4668562339082956005
+      IconTimer_18: -811786991394165780
+      IconTimer_19: 5099208632327876857
+      IconTimer_2: 1774464551866904471
+      IconTimer_20: 1527159177778141945
+      IconTimer_21: 450362174336044527
+      IconTimer_22: -6549889860137698427
+      IconTimer_23: 350334080784345938
+      IconTimer_24: -4786687098281438576
+      IconTimer_25: -5205658383923942088
+      IconTimer_26: 1314859269904203443
+      IconTimer_27: 2113378370943679200
+      IconTimer_28: -3338722301407591838
+      IconTimer_29: 1915411410472193419
+      IconTimer_3: -8519484798278407822
+      IconTimer_30: -5123502163414972516
+      IconTimer_31: 8615532305604891109
+      IconTimer_32: 5757585549848418564
+      IconTimer_33: -3744158868956750801
+      IconTimer_34: -5078346993090408545
+      IconTimer_35: 1128931276994560765
+      IconTimer_36: -3012760822729223146
+      IconTimer_37: -1540052192482301727
+      IconTimer_38: -1680112583488462705
+      IconTimer_39: -1665697670934698510
+      IconTimer_4: 6893670342443799495
+      IconTimer_40: 4148188671237962195
+      IconTimer_41: 2357675997642512552
+      IconTimer_42: -5329517524926511107
+      IconTimer_43: -7396313937063660016
+      IconTimer_44: -1228981351131059188
+      IconTimer_45: -7810854836026899704
+      IconTimer_46: -1545031191053404249
+      IconTimer_47: -7148689652372537454
+      IconTimer_48: -55450319893157244
+      IconTimer_49: 6058210762845179283
+      IconTimer_5: 4295502974608331393
+      IconTimer_50: 8775685885735628040
+      IconTimer_51: 430775244913959561
+      IconTimer_6: 971784539967771186
+      IconTimer_7: -450149500335864540
+      IconTimer_8: 8637949692233330574
+      IconTimer_9: 3940121312964507445
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

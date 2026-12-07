@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 5f3b2ffcc3d380149b5a4650ccec6af2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1318140740831489947
+    second: IconRestart_0
+  - first:
+      213: -2343578431854686078
+    second: IconRestart_1
+  - first:
+      213: -2555141736817661230
+    second: IconRestart_2
+  - first:
+      213: 1827598405096145710
+    second: IconRestart_3
+  - first:
+      213: 2880864239674586513
+    second: IconRestart_4
+  - first:
+      213: 4987561032647536572
+    second: IconRestart_5
+  - first:
+      213: 8109262268918560337
+    second: IconRestart_6
+  - first:
+      213: 6496352237778757837
+    second: IconRestart_7
+  - first:
+      213: -302647533812125110
+    second: IconRestart_8
+  - first:
+      213: -3260798048044738067
+    second: IconRestart_9
+  - first:
+      213: 2817411660648065512
+    second: IconRestart_10
+  - first:
+      213: 1792038819332531115
+    second: IconRestart_11
+  - first:
+      213: -505084316275188640
+    second: IconRestart_12
+  - first:
+      213: 6706238277149374371
+    second: IconRestart_13
+  - first:
+      213: 232420470756690590
+    second: IconRestart_14
+  - first:
+      213: -3760005250198426679
+    second: IconRestart_15
+  - first:
+      213: -5738988230736770724
+    second: IconRestart_16
+  - first:
+      213: -7639489456230264252
+    second: IconRestart_17
+  - first:
+      213: 8998241351374560131
+    second: IconRestart_18
+  - first:
+      213: -2612419685174576996
+    second: IconRestart_19
+  - first:
+      213: -2678737310175613918
+    second: IconRestart_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 2
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IconRestart_0
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 743
+        width: 139
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f2b3d150afa4210800000000000000
+      internalID: 1318140740831489947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 0
+        width: 1177
+        height: 966
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280d80245dfe97fd0800000000000000
+      internalID: -2343578431854686078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_2
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 898
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da653ac0205a8cd0800000000000000
+      internalID: -2555141736817661230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 903
+        width: 27
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2383dff01fec5910800000000000000
+      internalID: 1827598405096145710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_4
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 874
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195fde333c2eaf720800000000000000
+      internalID: 2880864239674586513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 887
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf698e7550673540800000000000000
+      internalID: 4987561032647536572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_6
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 881
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1567e51a113e98070800000000000000
+      internalID: 8109262268918560337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_7
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 879
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8ed9ce0fda72a50800000000000000
+      internalID: 6496352237778757837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_8
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 883
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42faf6eba7cccbf0800000000000000
+      internalID: -302647533812125110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_9
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 875
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de99106a3715fb2d0800000000000000
+      internalID: -3260798048044738067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_10
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 863
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9a8f26af4791720800000000000000
+      internalID: 2817411660648065512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_11
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 851
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3a602cfc99ed810800000000000000
+      internalID: 1792038819332531115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_12
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 859
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cdbca8d749df8f0800000000000000
+      internalID: -505084316275188640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_13
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 839
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7bd909e28511d50800000000000000
+      internalID: 6706238277149374371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_14
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 757
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a4bfdcf29b93300800000000000000
+      internalID: 232420470756690590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_15
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 753
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cba1547527c1dbc0800000000000000
+      internalID: -3760005250198426679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_16
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 457
+        width: 82
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5989c05c940b50b0800000000000000
+      internalID: -5738988230736770724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_17
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 717
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4429d08b0d41bf590800000000000000
+      internalID: -7639489456230264252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 487
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b59e795dc20ec70800000000000000
+      internalID: 8998241351374560131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_19
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 258
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c987ee43322debbd0800000000000000
+      internalID: -2612419685174576996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRestart_20
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 149
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ca564eb9633dad0800000000000000
+      internalID: -2678737310175613918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IconRestart_0: 1318140740831489947
+      IconRestart_1: -2343578431854686078
+      IconRestart_10: 2817411660648065512
+      IconRestart_11: 1792038819332531115
+      IconRestart_12: -505084316275188640
+      IconRestart_13: 6706238277149374371
+      IconRestart_14: 232420470756690590
+      IconRestart_15: -3760005250198426679
+      IconRestart_16: -5738988230736770724
+      IconRestart_17: -7639489456230264252
+      IconRestart_18: 8998241351374560131
+      IconRestart_19: -2612419685174576996
+      IconRestart_2: -2555141736817661230
+      IconRestart_20: -2678737310175613918
+      IconRestart_3: 1827598405096145710
+      IconRestart_4: 2880864239674586513
+      IconRestart_5: 4987561032647536572
+      IconRestart_6: 8109262268918560337
+      IconRestart_7: 6496352237778757837
+      IconRestart_8: -302647533812125110
+      IconRestart_9: -3260798048044738067
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
