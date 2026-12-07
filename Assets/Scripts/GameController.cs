@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -6,11 +7,11 @@ using UnityEngine.UI;
 /// <summary>시작·재시작, 단일 Coroutine 이동 주기와 각 시스템의 실행 순서를 관리한다.</summary>
 public sealed class GameController : MonoBehaviour
 {
-    public enum GameState { Idle, Running, GameOver, Cleared }
+    public enum GameState { Idle, Running, GameOver, Cleared, Paused }
 
     [SerializeField] private Board board;
     [SerializeField] private Snake snake;
-    [SerializeField, Min(0.01f)] private float moveInterval = 0.2f;
+    [SerializeField, Min(0.01f)] private float moveInterval = 0.5f;
     [SerializeField] private Button startButton;
     [SerializeField] private TMP_Text scoreText;
     [SerializeField] private TMP_Text gameOverText;
@@ -20,6 +21,21 @@ public sealed class GameController : MonoBehaviour
 
     public GameState State { get; private set; } = GameState.Idle;
     public int Score { get; private set; }
+    public Board Board => board;
+    public Snake Snake => snake;
+    public int MoveCount { get; private set; }
+    public int RunNumber { get; private set; }
+    public float ElapsedTime { get; private set; }
+    public int SimulationSpeed { get; private set; } = 1;
+    public Vector2Int NextDirection { get; private set; }
+    public event Action Changed;
+
+    private bool hasNextDirection;
+
+    private void Update()
+    {
+        if (State == GameState.Running) ElapsedTime += Time.deltaTime;
+    }
 
     private void OnEnable()
     {
@@ -30,13 +46,40 @@ public sealed class GameController : MonoBehaviour
     private void OnDisable()
     {
         if (startButton != null) startButton.onClick.RemoveListener(StartGame);
-        if (State == GameState.Running) FinishGame(GameState.GameOver);
+        if (State == GameState.Running || State == GameState.Paused)
+            FinishGame(GameState.GameOver);
     }
 
     // Button OnClick에서도 호출할 수 있다. 실행 중 중복 입력은 무시한다.
     public void StartGame()
     {
-        if (!isActiveAndEnabled || State == GameState.Running) return;
+        if (!isActiveAndEnabled || State == GameState.Running || State == GameState.Paused) return;
+        BeginGame();
+    }
+
+    public void RestartGame()
+    {
+        if (!isActiveAndEnabled) return;
+        StopMovement();
+        BeginGame();
+    }
+
+    public void TogglePause()
+    {
+        if (State == GameState.Running) State = GameState.Paused;
+        else if (State == GameState.Paused) State = GameState.Running;
+        else return;
+        RefreshUI();
+    }
+
+    public void CycleSimulationSpeed()
+    {
+        SimulationSpeed = SimulationSpeed == 1 ? 2 : SimulationSpeed == 2 ? 4 : 1;
+        RefreshUI();
+    }
+
+    private void BeginGame()
+    {
         if (board == null || snake == null)
         {
             Debug.LogError("GameController에 Board와 Snake를 연결해야 합니다.", this);
@@ -51,7 +94,11 @@ public sealed class GameController : MonoBehaviour
 
         // AI의 이전 탐색 상태도 함께 초기화한다.
         ai = new SnakeAI();
+        RunNumber++;
         Score = 0;
+        MoveCount = 0;
+        ElapsedTime = 0;
+        NextDirection = Vector2Int.zero;
         State = GameState.Running;
         if (board.IsFull(snake))
         {
@@ -60,17 +107,23 @@ public sealed class GameController : MonoBehaviour
         }
 
         board.TrySpawnFood(snake);
+        PrepareNextMove();
         RefreshUI();
         moveRoutine = StartCoroutine(MoveLoop());
     }
 
     private IEnumerator MoveLoop()
     {
-        while (State == GameState.Running)
+        float remaining = Mathf.Max(0.01f, moveInterval);
+        while (State == GameState.Running || State == GameState.Paused)
         {
-            yield return new WaitForSeconds(Mathf.Max(0.01f, moveInterval));
-            if (State != GameState.Running) yield break;
+            yield return null;
+            if (State != GameState.Running) continue;
+            // Apply speed changes to the current wait without changing the UI clock.
+            remaining -= Time.deltaTime * SimulationSpeed;
+            if (remaining > 0) continue;
             MoveOnce();
+            remaining = Mathf.Max(0.01f, moveInterval);
         }
         moveRoutine = null;
     }
@@ -83,12 +136,13 @@ public sealed class GameController : MonoBehaviour
             return;
         }
 
-        if (!ai.TryGetNextDirection(board.Size, snake.Body, board.Food, out Vector2Int direction) ||
-            !snake.TryMove(board, direction, out bool ateFood))
+        if (!hasNextDirection || !snake.TryMove(board, NextDirection, out bool ateFood))
         {
             FinishGame(GameState.GameOver);
             return;
         }
+
+        MoveCount++;
 
         if (ateFood)
         {
@@ -104,23 +158,36 @@ public sealed class GameController : MonoBehaviour
 
         // 먹이가 없으면 이동 후 한 번만 재시도한다. 같은 프레임에서 반복하지 않는다.
         if (!board.Food.HasValue) board.TrySpawnFood(snake);
+        PrepareNextMove();
         RefreshUI();
+    }
+
+    private void PrepareNextMove()
+    {
+        hasNextDirection = ai.TryGetNextDirection(board.Size, snake.Body, board.Food, out Vector2Int direction);
+        NextDirection = direction;
     }
 
     private void FinishGame(GameState result)
     {
         State = result;
+        StopMovement();
+        RefreshUI();
+    }
+
+    private void StopMovement()
+    {
         if (moveRoutine != null)
         {
             StopCoroutine(moveRoutine);
             moveRoutine = null;
         }
-        RefreshUI();
     }
 
     private void RefreshUI()
     {
-        if (startButton != null) startButton.interactable = State != GameState.Running;
+        if (startButton != null)
+            startButton.interactable = State != GameState.Running && State != GameState.Paused;
         if (scoreText != null) scoreText.text = $"점수: {Score}";
         if (gameOverText != null)
         {
@@ -128,5 +195,6 @@ public sealed class GameController : MonoBehaviour
             gameOverText.gameObject.SetActive(ended);
             gameOverText.text = State == GameState.Cleared ? "게임 클리어!" : "게임 오버";
         }
+        Changed?.Invoke();
     }
 }
